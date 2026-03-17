@@ -13,7 +13,8 @@
     "requiredScopes": [
       "crm.objects.contacts.read",
       "crm.objects.contacts.write",
-      "crm.schemas.contacts.read"
+      "crm.schemas.contacts.read",
+      "crm.schemas.contacts.write"
     ],
     "optionalScopes": [],
     "conditionallyRequiredScopes": []
