@@ -1,0 +1,45 @@
+{
+  "settings": {
+    "targetUrl": "https://wix-hubspot-integration-project.vercel.app/api/webhooks/hubspot",
+    "maxConcurrentRequests": 10
+  },
+  "subscriptions": {
+    "crmObjects": [
+      {
+        "subscriptionType": "object.creation",
+        "objectName": "contact",
+        "active": true
+      },
+      {
+        "subscriptionType": "object.propertyChange",
+        "objectName": "contact",
+        "propertyName": "email",
+        "active": true
+      },
+      {
+        "subscriptionType": "object.propertyChange",
+        "objectName": "contact",
+        "propertyName": "firstname",
+        "active": true
+      },
+      {
+        "subscriptionType": "object.propertyChange",
+        "objectName": "contact",
+        "propertyName": "lastname",
+        "active": true
+      },
+      {
+        "subscriptionType": "object.propertyChange",
+        "objectName": "contact",
+        "propertyName": "phone",
+        "active": true
+      },
+      {
+        "subscriptionType": "object.propertyChange",
+        "objectName": "contact",
+        "propertyName": "company",
+        "active": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "name": "Wix Contact Sync",
+  "uid": "wix-contact-sync",
+  "description": "Bi-directional contact sync between Wix and HubSpot with form capture and UTM attribution.",
+  "allowedUrls": [
+    "https://wix-hubspot-integration-project.vercel.app"
+  ],
+  "auth": {
+    "redirectUrls": [
+      "https://wix-hubspot-integration-project.vercel.app/api/auth/hubspot/callback",
+      "http://localhost:3000/api/auth/hubspot/callback"
+    ],
+    "requiredScopes": [
+      "crm.objects.contacts.read",
+      "crm.objects.contacts.write",
+      "crm.schemas.contacts.read"
+    ],
+    "optionalScopes": [],
+    "conditionallyRequiredScopes": []
+  },
+  "support": {
+    "supportEmail": "support@example.com",
+    "documentationUrl": "https://example.com/docs",
+    "supportUrl": "https://example.com/support"
+  },
+  "webhooks": {
+    "file": "./webhooks/webhooks.json"
+  }
+}
